@@ -1,0 +1,18 @@
+Họ tên : Mai Huy Hoàng
+Mã sinh viên : B26DTCN175
+Lớp CNTT1
+Mã đề A
+
+Câu 1: 
+Vì đường dẫn CSS sai, trình duyệt không tìm thấy tệp style.css nên không tải được CSS.
+Câu 2
+    <link rel="stylesheet" href="../CSS/style.css">
+    
+Câu 3
+Không. Vì sửa trong Elements chỉ là thay đổi tạm thời trên trình duyệt.
+1. Chữ A: teal.
+2. Chữ B: purple.
+Giải thích: 
+Chữ A có class note, nên quy tắc .
+Note có độ ưu tiên cao hơn p. 
+Chữ B chỉ áp dụng quy tắc p.
